@@ -31,10 +31,22 @@
       "env": {
         "EXPO_PUBLIC_API_URL": "https://api.yuwa.desuxlabs.com"
       }
+    },
+    "store-testing": {
+      "extends": "production",
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://staging-yuwa.51.161.162.206.sslip.io"
+      }
     }
   },
   "submit": {
     "production": {
+      "android": {
+        "track": "internal"
+      }
+    },
+    "store-testing": {
       "android": {
         "track": "internal"
       }
