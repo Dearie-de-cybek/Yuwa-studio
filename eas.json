@@ -1,0 +1,55 @@
+{
+  "cli": {
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "node": "24.22.1",
+      "developmentClient": true,
+      "distribution": "internal",
+      "environment": "development",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://staging-yuwa.51.161.162.206.sslip.io"
+      },
+      "ios": {
+        "simulator": true
+      }
+    },
+    "preview": {
+      "node": "24.22.1",
+      "distribution": "internal",
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://staging-yuwa.51.161.162.206.sslip.io"
+      }
+    },
+    "production": {
+      "node": "24.22.1",
+      "distribution": "store",
+      "environment": "production",
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api.yuwa.desuxlabs.com"
+      }
+    },
+    "store-testing": {
+      "extends": "production",
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://staging-yuwa.51.161.162.206.sslip.io"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "android": {
+        "track": "internal"
+      }
+    },
+    "store-testing": {
+      "android": {
+        "track": "internal"
+      }
+    }
+  }
+}
