@@ -63,6 +63,7 @@ function Screens() {
         <Stack.Screen name="clients/[id]" />
         <Stack.Screen name="time-off" />
         <Stack.Screen name="messages" />
+        <Stack.Screen name="waitlist" />
       </Stack.Protected>
     </Stack>
   );
