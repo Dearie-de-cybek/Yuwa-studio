@@ -24,6 +24,7 @@ export default function More() {
       <Section title="Studio" />
       <Row icon="user" title="Clients" hint="History, notes and contact" onPress={() => router.push("/clients")} />
       <Row icon="clock" title="Time off" hint="Days off, holidays and blocked time" onPress={() => router.push("/time-off")} />
+      {owner && <Row icon="clock" title="Waitlist" hint="Offer open appointments" onPress={() => router.push("/waitlist")} />}
       {owner && <Row icon="chat" title="Messages" hint="From the website's contact form" onPress={() => router.push("/messages")} />}
       <Row icon="web" title="Open the web studio" hint={owner ? "Website, app content, team and reports" : "Your diary and hours"} onPress={() => Linking.openURL(web)} />
       <Section title="Account" />
